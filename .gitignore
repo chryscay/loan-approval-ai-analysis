@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+*.sqlite3
+
+# OS junk
+.DS_Store
+
